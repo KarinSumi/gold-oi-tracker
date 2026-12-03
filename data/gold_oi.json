@@ -1,19 +1,7 @@
 {
-  "updated_at": "2026-11-27T17:50:46.093529",
+  "updated_at": "2026-12-03T09:49:18.399753",
   "product": "Gold Futures (GC)",
   "records": [
-    {
-      "date": "2026-09-18",
-      "volume": 75862,
-      "open_interest": 317615,
-      "open": 4381.6,
-      "high": 4439.8,
-      "low": 4372.2,
-      "close": 4404.9,
-      "dxy": 100.248,
-      "net_managed_money": 134972,
-      "net_commercials": 0
-    },
     {
       "date": "2026-09-25",
       "volume": 66819,
@@ -240,6 +228,18 @@
       "close": 3661.6,
       "dxy": 103.665,
       "net_managed_money": 102942,
+      "net_commercials": 0
+    },
+    {
+      "date": "2026-12-03",
+      "volume": 56583,
+      "open_interest": 261407,
+      "open": 3687.1,
+      "high": 3716.2,
+      "low": 3662.9,
+      "close": 3696.1,
+      "dxy": 104.836,
+      "net_managed_money": 101411,
       "net_commercials": 0
     }
   ]
